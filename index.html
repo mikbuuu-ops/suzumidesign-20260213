@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuZumiデザイン</title>
+    <meta name="description"
+        content="次の一歩へ。Web制作・グラフィックデザインを通して、集客を一緒に考えます。">
+    <!-- リセットCSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@4.0.1/destyle.css">
+    <!-- Googleフォント CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">    
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- style.css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- OGP -->
+    <meta property="og:title" content="SuZumiデザイン ポートフォリオサイト">
+    <meta property="og:description" content="SuZumiデザイン ポートフォリオサイトです。">
+    <meta property="og:url" content="WEBページのURL">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="WEBページのURL/img/ogp.jpg">
+
+    <!-- Twitter:OGP -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@mi09684916">
+
+    <!-- 検索の非表示 -->
+    <meta name="robots" content="noindex">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="header__nav">
+      <div class="header__logo">
+        <a href="#top">
+        <img src="images/logo.png" alt="SuZumiデザイン">
+      </a>     
+      </div>
+      <ul class="header__menu">
+        <li class="header__menu-item">
+          <a href="#works" class="header__menu-link">
+            <span class="en">Works</span>
+            <span class="ja">制作したもの</span>
+          </a>
+        </li>
+      
+        <li class="header__menu-item">
+          <a href="#service" class="header__menu-link">
+            <span class="en">Service</span>
+            <span class="ja">できること</span>
+          </a>
+        </li>
+      
+        <li class="header__menu-item">
+          <a href="#faq" class="header__menu-link">
+            <span class="en">Faq</span>
+            <span class="ja">よくある質問</span>
+          </a>
+        </li>
+      
+        <li class="header__menu-item">
+          <a href="#about" class="header__menu-link">
+            <span class="en">About</span>
+            <span class="ja">私について</span>
+          </a>
+        </li>
+      </ul>
+        
+      <div class="header__contact">
+        <a href="#contact" class="header__contact-button">
+          <span class="en">Contact</span>
+          <span class="ja">無料相談・お問い合わせ</span>
+        </a>
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- ハンバーガーメニュー -->
+<div id="hamburger" class="hamburger">
+  <div class="hamburger__border"></div>
+  <div class="hamburger__border"></div>
+</div>
+
+<!-- SPメニュー -->
+<div id="mobile-nav" class="header__drawer">
+  <ul class="header__drawer-menu">
+
+    <li class="nav__item">
+      <a href="#works" class="nav__link">
+        <span class="en">Works</span>
+        <span class="ja">制作したもの</span>
+      </a>
+    </li>
+
+    <li class="nav__item">
+      <a href="#service" class="nav__link">
+        <span class="en">Service</span>
+        <span class="ja">できること</span>
+      </a>
+    </li>
+
+    <li class="nav__item">
+      <a href="#faq" class="nav__link">
+        <span class="en">Faq</span>
+        <span class="ja">よくある質問</span>
+      </a>
+    </li>
+
+    <li class="nav__item">
+      <a href="#about" class="nav__link">
+        <span class="en">About</span>
+        <span class="ja">私について</span>
+      </a>
+    </li>
+
+    <!-- Contact -->
+    <li class="drawer-contact nav__item">
+      <a href="#contact" class="nav__link nav__link--contact">
+        <span class="en">Contact</span>
+        <span class="ja">無料相談・お問い合わせ</span>
+      </a>
+    </li>
+
+  </ul>
+</div>
+
+
+  <!-- ヒーローエリア -->
+  <main>
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <!-- Text Area -->
+        <div class="hero__content">
+          <h1 class="hero__title" id="typing">
+            次の一歩へ。
+          </h1>
+          <!-- <p class="hero__subtitle">次の一歩へ。</p> -->
+          <h2 class="hero__subtitle">
+            Web制作・グラフィックデザインを通して、<br>
+            集客を一緒に考えます。
+          </h2>
+        </div>
+    
+        <!-- Image Area -->
+        <div class="hero__image">
+          <img src="images/top-img.png" alt="">
+        </div>
+      </div>
+
+      <div class="hero__wave">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <g class="wave-group">
+            <path
+              d="M0,30 C240,60 480,0 720,30 960,60 1200,0 1440,30"
+              fill="none"
+              stroke="#e2e253"
+              stroke-width="3"
+            />
+            <path
+              d="M1440,30 C1680,60 1920,0 2160,30 2400,60 2640,0 2880,30"
+              fill="none"
+              stroke="#e2e253"
+              stroke-width="3"
+            />
+          </g>
+        </svg>
+      </div>
+
+      <div class="scroll-indicator">
+        <span class="scroll-text">SCROLL</span>
+        <span class="scroll-line"></span>
+      </div>      
+      
+    </section>
+
+    <!-- works -->
+    <div class="page">
+
+      <!-- ===== Page Header ===== -->
+      <header class="section-header">
+        <p class="section-header__en">Works</p>
+        <h2 class="section-header__ja">制作したもの</h2>
+      </header>
+          
+      <!-- ===== Works ===== -->
+      <section class="works works--web" id="works">
+        <div class="container">
+          <h2 class="__title">Web制作</h2>
+    
+        <div class="works__grid">
+          <article class="work-card">
+            <div class="work-card__image-wrapper">
+            <img src="images/works-web1.png" alt="" class="work-card__image">
+            </div>
+            <span class="work-card__tag">自主制作</span>
+            <div class="review">
+              <img src="images/icon.png" alt="" class="review__avatar">
+              <div class="review__content">
+                <p class="review__author">SuZumi</p>
+                <p class="review__text">
+                  テキストテキストテキストテキストテキスト
+                </p>
+              </div>
+            </div>
+          </article>
+              
+          <article class="work-card">
+            <div class="work-card__image-wrapper">
+            <img src="images/works-web2.png" alt="" class="work-card__image">
+            </div>
+            <span class="work-card__tag">自主制作</span>
+            <div class="review">
+              <img src="images/icon.png" alt="" class="review__avatar">
+              <div class="review__content">
+                <p class="review__author">SuZumi</p>
+                <p class="review__text">
+                  テキストテキストテキストテキストテキスト
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card__image-wrapper">
+            <img src="images/works-web3.png" alt="" class="work-card__image">
+            </div>
+            <span class="work-card__tag">自主制作</span>
+            <div class="review">
+              <img src="images/icon.png" alt="" class="review__avatar">
+              <div class="review__content">
+                <p class="review__author">SuZumi</p>
+                <p class="review__text">
+                  テキストテキストテキストテキストテキスト
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+            <a href="#" class="more-link">
+              <span class="more-link__text">もっとみる</span>
+              <span class="more-link__arrow"></span>
+            </a>
+        </div>    
+      </section>
+    
+      <!-- ===== Graphics ===== -->
+      <section class="works  works--graphic">
+        <div class="container">
+            <h2 class="__title">グラフィック制作</h2>
+        
+            <div class="works__grid">
+              <article class="work-card">
+                <div class="work-card__image-wrapper">
+                <img src="images/works-gf1.png" alt="" class="work-card__image">
+                </div>
+                <span class="work-card__tag">チラシ</span>
+                <div class="review">
+                  <img src="../images/user.png" alt="" class="review__avatar">
+                  <div class="review__content">
+                    <p class="review__author">託児施設<br>ぽっぽちゃん家</p>
+                    <p class="review__text">
+                      テキストテキストテキストテキストテキスト
+                    </p>
+                  </div>
+                </div>
+              </article>
+                  
+              <article class="work-card">
+                <div class="work-card__image-wrapper">
+                <img src="images/preparation-img.png" alt="" class="work-card__image">
+                </div>
+                <span class="work-card__tag">準備中</span>
+                <div class="review">
+                  <img src="images/icon.png" alt="" class="review__avatar">
+                  <div class="review__content">
+                    <p class="review__author">SuZumi</p>
+                    <p class="review__text">
+                      テキストテキストテキストテキストテキスト
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="work-card">
+                <div class="work-card__image-wrapper">
+                <img src="images/preparation-img.png" alt="" class="work-card__image">
+                </div>
+                <span class="work-card__tag">準備中</span>
+                <div class="review">
+                  <img src="images/icon.png" alt="" class="review__avatar">
+                  <div class="review__content">
+                    <p class="review__author">SuZumi</p>
+                    <p class="review__text">
+                      テキストテキストテキストテキストテキスト
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <a href="#" class="more-link">
+              <span class="more-link__text">もっとみる</span>
+              <span class="more-link__arrow"></span>
+            </a>
+        </div>
+      </section>
+    
+    </div>
+
+
+    <!-- サービス -->
+      <section class="service" id="service">
+        <!-- 背景ラッパー -->
+        <div class="service-bg">
+          <div class="service-bg__base"></div>
+          <div class="service-bg__shadow"></div>
+        </div>
+            <div class="container">
+              <header class="section-header">
+                <p class="section-header__en">Service</p>
+                <h2 class="section-header__ja">できること</h2>
+              </header>
+          
+              <!-- Web Design -->
+              
+              <article class="service-card">
+                <div class="service-card__content">
+                  
+                  <h3 class="service-card__title">Webデザイン</h3>
+                  <p class="service-card__text">
+                    WordPressのオリジナルテーマ制作や、Studioを使ったノーコード制作に対応しています。<br><br>
+                    ホームページやLPなど、目的や運用方法に合わせて、
+                    集客につながる形を一緒に考えます。
+                  </p>
+                  <a href="#" class="service-card__link">詳しくみる</a>
+                </div>
+          
+                <div class="service-card__image">
+                  <img src="images/service-web.jpg" alt="">
+                </div>
+              </article>
+          
+              <!-- Graphic Design -->
+              <article class="service-card service-card--reverse">
+                <div class="service-card__content">
+                  <h3 class="service-card__title">グラフィックデザイン</h3>
+                  <p class="service-card__text">
+                    広告バナーやパンフレット、ポスター、ロゴなどの制作に対応しています。<br><br>
+                    「どんな場面で使うか」を大切にしながら、
+                    伝えたい内容がきちんと届くデザインを考えます。
+                  </p>
+                  <a href="#" class="service-card__link">詳しくみる</a>
+                </div>
+          
+                <div class="service-card__image">
+                  <img src="images/service-gf.jpg" alt="">
+                </div>
+              </article>
+          
+            </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section class="faq" id="faq">
+      <div class="container">
+    
+        <header class="section-header">
+          <p class="section-header__en">Faq</p>
+          <h2 class="section-header__ja">よくある質問</h2>
+        </header>
+    
+        <div class="faq-list">
+    
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text">とりあえず相談だけでも良いですか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                もちろん大丈夫です。<br>「いきなり依頼は不安…」という方も多いので、まずはお話を聞かせていただくだけでも問題ありません。
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text">何を作りたいか、まだ決まっていなくても相談できますか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                はい、大丈夫です。<br>「集客をどうしたいか」「今どんなことで困っているか」など、お話を伺いながら一緒に整理していきます。 方向性が決まっていない状態でも、安心してご相談ください。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text">デザインだけお願いすることも可能ですか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                はい、可能です。 <br>WEBデザインのみ、グラフィックデザインのみのご依頼も承っています。 ただし、目的や使い方によっては、全体を見たご提案をさせていただくこともあります。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text">予算が限られているのですが、相談できますか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                はい、ご相談可能です。<br>ご予算や状況を伺ったうえで、無理のない範囲でできる方法をご提案します。「今やらなくてもいいこと」も正直にお伝えします。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text">制作期間はどれくらいかかりますか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                内容や規模によって異なりますが、事前にスケジュールの目安をお伝えします。<br>お急ぎの場合も、まずはご相談ください。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text"> 制作後の更新や運用の相談もできますか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                はい、可能です。 更新方法のご案内や、運用についてのご相談など、制作後も無理のない形でサポートします。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span class="faq-q">Q</span>
+              <span class="faq-text"> 対面での打ち合わせは可能ですか？</span>
+            </button>
+    
+            <div class="faq-answer">
+              <span class="faq-a">A</span>
+              <p>
+                基本はオンラインでの打ち合わせをお願いしていますが、 内容や状況によっては対面での対応も可能です。ご希望があればご相談ください。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <!-- 背景 -->
+      <div class="about-bg about-bg--base"></div>
+      <div class="about-bg about-bg--tl"></div>
+      <div class="about-bg about-bg--br"></div>
+    
+      <div class="about__inner">
+        <header class="about__header">
+          <p class="about__en">About</p>
+          <h2 class="about__ja">私について</h2>
+        </header>
+    
+        <div class="about__content">
+          <div class="about__image">
+            <img src="images/IMG_4659 2.PNG" alt="プロフィール写真">
+          </div>
+    
+          <div class="about__text">
+            <p class="about__description">
+              私は、Web制作やグラフィックデザインを「課題解決のための手段」だと考えています。<br>
+              必要としている人に、「価値」が届くように、様々な手段を考えながら一緒に解決策を考えていきます。<br><br>
+              制作では、<br>
+              ・まずお話を聞くこと<br>
+              ・分かりやすく説明すること<br>
+              ・無理な提案をしないこと<br>
+              を大切にしています。
+            </p>
+    
+            <p class="about__skills">
+              <span>skill</span><br>
+              WordPress / Studio / Figma / VS Code / Illustrator / Photoshop / Canva
+            </p>
+    
+            <p class="about__personal">
+              北海道札幌市在住、一児（4歳）の母<br>
+              趣味：キャンプ・温泉・ドライブ<br>
+              好きなこと：子どもと遊ぶこと、野菜屋さん巡り
+            </p>
+    
+            <div class="about-page__sns">
+              <a href="#" class="about-page__sns-link" aria-label="X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            
+              <a href="#" class="about-page__sns-link" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<!-- スライダー -->
+  <section class="works-slider">
+    <div class="works-slider__inner">
+  
+      <button class="works-slider__arrow works-slider__arrow--prev">
+        ←
+      </button>
+
+      <div class="works-slider__viewport">
+        <div class="works-slider__track">
+          <!-- 1セット目 -->
+          <div class="works-slider__slide"><img src="images/works-web1.png" alt="制作物1"></div>
+          <div class="works-slider__slide"><img src="images/works-web2.png" alt="制作物2"></div>
+          <div class="works-slider__slide"><img src="images/works-web3.png" alt="制作物3"></div>
+          <div class="works-slider__slide"><img src="images/works-web3.png" alt="制作物3"></div>
+      
+          <!-- 2セット目（同じ内容を複製） -->
+          <div class="works-slider__slide"><img src="images/works-web1.png" alt="制作物1"></div>
+          <div class="works-slider__slide"><img src="images/works-web2.png" alt="制作物2"></div>
+          <div class="works-slider__slide"><img src="images/works-web3.png" alt="制作物3"></div>
+          <div class="works-slider__slide"><img src="images/works-web3.png" alt="制作物3"></div>
+        </div>
+      </div>
+  
+      <!-- <div class="works-slider__viewport">
+        <ul class="works-slider__track">
+          <li class="works-slider__slide">
+            <img src="images/works-web1.png" alt="制作物1">
+          </li>
+          <li class="works-slider__slide">
+            <img src="images/works-web2.png" alt="制作物2">
+          </li>
+          <li class="works-slider__slide">
+            <img src="images/works-web3.png" alt="制作物3">
+          </li>
+          <li class="works-slider__slide">
+            <img src="images/works-web3.png" alt="制作物3">
+          </li>
+        </ul>
+      </div> -->
+  
+      <button class="works-slider__arrow works-slider__arrow--next">
+        →
+      </button>
+  
+    </div>
+  </section>
+
+<!-- お問い合わせ -->
+<section class="contact" id="contact">
+  <!-- 山背景 -->
+  <div class="contact__mountain">
+    <svg viewBox="0 0 1440 360" preserveAspectRatio="none">
+      
+      <!-- 白い山（塗り） -->
+      <path
+        d="M0,300
+           C240,170 480,80 720,80
+           960,80 1200,170 1440,300
+           L1440,0 L0,0 Z"
+        fill="#ffffff"
+      />
+  
+      <!-- 黄色い縁（カーブのみ） -->
+      <path
+        d="M0,300
+           C240,170 480,80 720,80
+           960,80 1200,170 1440,300"
+        fill="none"
+        stroke="#e2e453"
+        stroke-width="12"
+      />
+  
+    </svg>
+  </div>
+              
+  <div class="contact__inner">
+    <!-- セクションタイトル -->
+    <header class="section-header">
+      <p class="section-header__en">Contact</p>
+      <h2 class="section-header__ja">無料相談・お問い合わせ</h2>
+    </header>
+
+    <!-- コンテンツ（左右） -->
+    <div class="contact__content">
+      <!-- 左：悩み訴求 -->
+      <div class="contact__lead">
+        <div class="contact__card">
+          <p class="contact__card-title">こんなお悩みありませんか？</p>
+          <ul class="contact__list">
+            <li>
+              <i class="fa-regular fa-circle-check"></i>
+              一人で考えているうちに、手が止まってしまった
+            </li>
+            <li>
+              <i class="fa-regular fa-circle-check"></i>
+              とりあえず作ったまま、更新できていない
+            </li>
+            <li>
+              <i class="fa-regular fa-circle-check"></i>
+              集客のことを考えたいけど、何をすれば良いか分からない
+            </li>
+            <li>
+              <i class="fa-regular fa-circle-check"></i>
+              自分の強みをどう伝えればいいか迷っている
+            </li>
+            <li>
+              <i class="fa-regular fa-circle-check"></i>
+              デザインの相談をしたいけど、うまく言葉にできない
+            </li>
+          </ul>
+
+          <p class="contact__note">
+            どんな些細なことでも大丈夫です。<br>
+            まずはお気軽にご相談ください。<br><br>
+            3日以内にご返信いたします。
+          </p>
+        </div>
+      </div>
+
+      <!-- 右：フォーム -->
+      <div class="contact__form">
+        <form>
+          <div class="form-group">
+            <label>お名前（必須）</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>メールアドレス（必須）</label>
+            <input type="email">
+          </div>
+
+          <div class="form-group">
+            <label>電話番号</label>
+            <input type="tel">
+          </div>
+
+          <div class="form-group">
+            <label>相談したいこと</label>
+            <select>
+              <option>制作について</option>
+              <option>料金について</option>
+              <option>その他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>お問い合わせ内容</label>
+            <textarea rows="6"></textarea>
+          </div>
+
+          <button type="submit" class="form-button">送信する</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="footer__inner">
+
+    <!-- ロゴ -->
+    <a href="#top" class="footer__logo">
+      <img src="images/logo.png" alt="SuZumiデザイン">
+    </a>
+
+    <!-- ナビ -->
+    <nav class="footer__nav">
+      <ul class="footer__menu">
+        <li class="footer__item">
+          <a href="#works" class="footer__link">
+            <span class="en">Works</span>
+            <span class="ja">制作したもの</span>
+          </a>
+        </li>
+
+        <li class="footer__item">
+          <a href="#service" class="footer__link">
+            <span class="en">Service</span>
+            <span class="ja">できること</span>
+          </a>
+        </li>
+
+        <li class="footer__item">
+          <a href="#faq" class="footer__link">
+            <span class="en">Faq</span>
+            <span class="ja">よくある質問</span>
+          </a>
+        </li>
+
+        <li class="footer__item">
+          <a href="#about" class="footer__link">
+            <span class="en">About</span>
+            <span class="ja">私について</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <p class="footer__copy">
+      ©︎ SuZumi Design
+    </p>
+
+  </div>
+</footer>
+
+      <!-- gsap -->
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+      <!-- ScrollTrigger -->
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+      <script src="js/main.js"></script>
+
+</body>
+</html>
