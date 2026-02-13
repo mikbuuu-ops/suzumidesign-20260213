@@ -6,6 +6,11 @@ html {
   scroll-margin-top: 80px;
 }
 
+html {
+  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+
+
 
 
 /* =========================
@@ -265,6 +270,29 @@ html {
     display: flex;
   }
 }
+
+.header__menu-link {
+  position: relative;
+  transition: color .3s ease;
+}
+
+/* 下線 */
+.header__menu-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 1px;
+  background: #000;
+  transition: width .3s ease;
+}
+
+/* ホバー時 */
+.header__menu-link:hover::after {
+  width: 100%;
+}
+
 
 /* =========================
    Hero Section
@@ -756,7 +784,7 @@ html {
 
 /* 説明文 */
 .service-card__text {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
   margin-bottom: 32px;
 }
